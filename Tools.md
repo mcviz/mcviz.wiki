@@ -17,9 +17,9 @@ Chainmail
 ---------------
 Summarizes multiple Particles that start and end at the same vertex. This reduces the "Chainmail look" that you get when you use -sFancyLines and -tGluballs on a QCD event.
 
-Jets
+Clusters
 -------
-Summarizes "Jets" (particles after a hadronization vertex) into one "particle".
+Summarizes clusters (particles after a hadronization vertex) into one "particle". A hadronization vertex is one where there is are at least a colored-only object and an anti-colored only object going in, and no colored objects coming out.
 
 Pluck
 ---------
