@@ -27,18 +27,13 @@ You can also checkout the source code and start committing to it, without needin
 MCViz supplies a number of ways of changing the presentation of your event. 
 These are called "Tools". One of the basic ideas is that tools can be run one after another. 
 Information about how to control the tools can be found with "./mcv --help".
+
 There are two kinds of Tool Classes: 1) Those of which there are only one instance, 2) those which you can apply repeatedly (by having several instances of them).
 The order in which tools of a given class are specified on the commandline is significant.
 
-The tool classes are applied in this order: OptionSets, Transforms, Annotations, Layout, Styles, Layout Engine and Painters.
-Layout, Engine and Painters are all tool classes of type (1), where OptionSets, Transforms, Annotations and Styles are of type (2).
+The tool classes are applied in this order: Transforms, Annotations, Layout, Styles, Layout Engine and Painters.
+Layout, Engine and Painters are all tool classes of type (1), where  Transforms, Annotations and Styles are of type (2).
 That might seem like more than a handful, but let's focus on one at a time:
-
-## OptionSets (--optionset)
-
-An OptionSet specifies some options which are used if they are not overridden elsewhere. 
-At the moment there is only one optionset, which is always used (unless you were to write your own).
-This default OptionSet specifies a default Layout, Layout Engine and Painter.
 
 ## Specifying options to tools
 
