@@ -101,7 +101,7 @@ A plain old graph:
 
 ---
 
-We could add some colours using `-sSimpleColors` - the convention is that coloured particles are 
+We could add some colours using `-sSimpleColors` - the convention is that coloured particles are red, anti-coloured blue, gluons are green, bosons magenta and leptons almond.
     
     ./mcv ex/pythia/LEP/out09-zpole -psvg:doc/ex2.svg -sSimpleColors
     
@@ -130,4 +130,13 @@ It is also possible to change the orientation of the graph:
     ./mcv ex/pythia/LEP/out09-zpole -psvg:doc/ex5.svg -tGluballs -tClusters -sSimpleColors -edot:orientation=LR
     
 [[ex5.png|frame]]
+
+
+---
+
+Here is a demonstration of the dual of the "Feynman" graph.
+
+    ./mcv ex/pythia/LEP/out09-zpole -psvg:doc/ex5.svg -tGluballs -tClusters -sSimpleColors -edot:orientation=LR -lDual
+    
+[[ex6.png|frame]]
 
