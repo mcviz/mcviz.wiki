@@ -6,7 +6,7 @@
 * graphviz
 * mcviz's source code.
 * some physics events to look at. Examples can be found in the mcviz.examples repository, also available on github.
-* A good svg viewer (inkscape, or a modern browser + the `navisvg` painter, see below)
+* A good svg viewer (inkscape or firefox work nicely)
 
 ## Second, bootstrap mcviz
 
