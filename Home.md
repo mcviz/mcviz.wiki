@@ -145,6 +145,6 @@ Here is a demonstration of the dual of the "Feynman" graph.
 
 ---
 
-Here is a more complicated example, complete with an SVG you can zoom into online here: [[ttbar.svg]]
+Here is a more complicated example, complete with an SVG you can zoom into online [[here|ttbar.svg]].
 
 [[ttbar.png|frame]]
