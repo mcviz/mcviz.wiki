@@ -97,7 +97,7 @@ A plain old graph:
 
     ./mcv ex/pythia/LEP/out09-zpole -psvg:doc/ex1.svg
     
-[[ex1.png|frame|alt=An example mcviz graph]]
+[[ex1.png|frame]]
 
 ---
 
@@ -105,7 +105,7 @@ We could add some colours using `-sSimpleColors` - the convention is that colour
     
     ./mcv ex/pythia/LEP/out09-zpole -psvg:doc/ex2.svg -sSimpleColors
     
-[[ex2.png|frame|alt=An example mcviz graph]]
+[[ex2.png|frame]]
 
 ---
 
@@ -113,7 +113,7 @@ Here is another way of colouring the graph, picking a hue for a given colour-ant
 
     ./mcv ex/pythia/LEP/out09-zpole -psvg:doc/ex2.svg -sQCDRainbow
 
-[[ex3.png|frame|alt=An example image]]
+[[ex3.png|frame]]
 
 ---
 
@@ -121,7 +121,7 @@ The graph is still a little cluttered. We can summarize the gluon self-interacti
 
     ./mcv ex/pythia/LEP/out09-zpole -psvg:doc/ex4.svg -tGluballs -tClusters -sSimpleColors
     
-[[ex4.png|frame|alt=An example image]]
+[[ex4.png|frame]]
 
 ---
 
@@ -129,5 +129,5 @@ It is also possible to change the orientation of the graph:
 
     ./mcv ex/pythia/LEP/out09-zpole -psvg:doc/ex5.svg -tGluballs -tClusters -sSimpleColors -edot:orientation=LR
     
-[[ex5.png|frame|alt=An example image]]
+[[ex5.png|frame]]
 
