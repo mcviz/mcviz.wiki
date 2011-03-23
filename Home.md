@@ -23,7 +23,7 @@ Try taking a look at MCViz's help for more information:
 ## Basics
 
 MCViz is written in the spirit of open source. We especially rely on your feedback, so if you have any constructive criticism or notice any mistakes or inconsistencies no matter how small, please give us a shout at dev@mcviz.net.
-You can also checkout the source code and start committing to it, without needing our permission.
+You can also checkout the source code and start committing to it, without needing our permission. Just let us know if you make something good!
 
 MCViz supplies a number of ways of changing the presentation of your event. 
 These are called "Tools". One of the basic ideas is that tools can be run one after another. 
