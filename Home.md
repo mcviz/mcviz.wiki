@@ -89,7 +89,7 @@ which can be navigated with a recent web browser by clicking and dragging and us
 
 # Some examples to get you started
 
-For the below examples, we checked out the [mcviz.examples](https://github.com/mcviz/mcviz.examples) repository and linked `mcviz.examples/mcviz/examples/inputs/` to `ex/`. 
+For the below examples, we checked out the [mcviz.examples](https://github.com/mcviz/mcviz.examples) ([tarball](https://github.com/mcviz/mcviz.examples/tarball/master)) repository and linked `mcviz.examples/mcviz/examples/inputs/` to `ex/`. 
 The `-psvg:` option specifies to where the svg painter should save the resulting svg file.
 
 ---
