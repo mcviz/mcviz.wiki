@@ -38,6 +38,8 @@ Most tools take options of some kind. Information about these options can be don
 If you want to miss out options, you can used named arguments. For example, you could write `-edot:orientation=LR`, 
 which would specify the orientation parameter whilst leaving the others at their defaults.
 
+A rough and ready list of tools and their options is available at [[ToolReference]].
+
 ## Transforms (-t)
 
 A transform changes the graph layout in some way. 
