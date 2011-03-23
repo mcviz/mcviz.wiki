@@ -45,9 +45,9 @@ A rough and ready list of tools and their options is available at [[ToolReferenc
 A transform can change the graph topology in some way. 
 There are several reasons it might be desirable to do this,
 for example: Pythia has recoil vertices which cause particle lines to have apparent "kinks", nonphysical vertices.
-These can be removed with -t`NoKinks`.
+These can be removed with `-tNoKinks`.
 
-Another example is -t`Gluballs`, which causes all gluon self-interaction to be removed and summarized as one vertex with many gluons coming out of it.
+Another example is `-tGluballs`, which causes all gluon self-interaction to be removed and summarized as one vertex with many gluons coming out of it.
 
 A single transformation can be applied repeatedly, and the order in which transformations are specified matters.
 
@@ -77,7 +77,7 @@ Graphviz supplies multiple engines, each of which can produce very different eff
 More information can be found with "man graphviz", but the engines are the following programs:
 
 * dot -
-    Displays a heirarchical layout, which is useful for looking at the topology of an event. The orientation of the graph can be specified with -e`dot:orientation=XX` where `XX` is `LR` or `TB`.
+    Displays a heirarchical layout, which is useful for looking at the topology of an event. The orientation of the graph can be specified with `-edot:orientation=XX` where `XX` is `LR` or `TB`.
 
 * fdp -
     Tries to layout the graph by using a "spring" model, where the edges attract and vertices repel. 
