@@ -12,7 +12,7 @@
     
     $ tar xzvf mcviz-repo-0.2-0-g6ea5990.tar.gz
     $ cd mcviz-repo-6ea5990
-    $ ./mcviz_bootstrap.py
+    $ python2.6 mcviz_bootstrap.py
     
 
 ## Then go!
