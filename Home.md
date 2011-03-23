@@ -33,7 +33,9 @@ That might seem like more than a handful, but let's focus on one at a time:
 
 ## Specifying options to tools
 
-Most tools take options of some kind. Information about these options can be done by running `./mcv --help toolname`. If you want to miss out options, you can used named arguments. For example, 
+Most tools take options of some kind. Information about these options can be done by running `./mcv --help toolname`. 
+If you want to miss out options, you can used named arguments. For example, you could write `-edot:orientation=LR`, 
+which would specify the orientation parameter whilst leaving the others at their defaults.
 
 ## Transforms (-t)
 
