@@ -18,6 +18,7 @@
 Try taking a look at MCViz's help for more information:
 
     $ ./mcv --help
+    $ ./mcv --demo /my/hepmc/file && firefox mcviz.svg
 
 ## Basics
 
