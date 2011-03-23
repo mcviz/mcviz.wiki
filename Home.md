@@ -51,7 +51,7 @@ A single transformation can be applied repeatedly, and the order in which transf
 
 ## Annotations (-a)
 
-These allow you to change the text that is shown next to a particle, to include information like the particle `index`, `colour`, `pt` or MC `status` code. 
+These allow you to change the text that is shown next to a particle, to include information like the particle `index`, `color`, `pt` or MC `status` code. 
 Multiple annotations can be specified at a time, and their individual locations (superscript, subscript, etc) can be specified.
 
 ## Layouts (-l) [default: Feynman]
