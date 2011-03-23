@@ -3,20 +3,22 @@
 ## First, you will need:
 
 * Python 2.6 or above
-* graphviz
-* mcviz's source code.
-* some physics events to look at. Examples can be found in the mcviz.examples repository, also available on github.
-* A good svg viewer (inkscape or firefox work nicely)
+* [graphviz](http://graphviz.org) (Present on [lxplus](http://plus.web.cern.ch/plus/))
+* mcviz's [source code](http://github.com/mcviz/repo/tarball/0.2).
+* some physics events to look at. Examples can be found in the [mcviz.examples repository](https://github.com/mcviz/mcviz.examples/tarball/master)
+* A good svg viewer (Inkscape or Firefox will work nicely)
 
-## Second, bootstrap mcviz
-
-    $ cd /path/to/mcviz/
-    $ ./mcviz_bootstrap
+## Second, extract and bootstrap mcviz
+    
+    $ tar xzvf mcviz-repo-0.2-0-g6ea5990.tar.gz
+    $ cd mcviz-repo-6ea5990
+    $ ./mcviz_bootstrap.py
+    
 
 ## Then go!
 
 Try taking a look at MCViz's help for more information:
-
+    
     $ ./mcv --help
     $ ./mcv --demo /my/hepmc/file && firefox mcviz.svg
 
