@@ -42,7 +42,7 @@ A rough and ready list of tools and their options is available at [[ToolReferenc
 
 ## Transforms (-t)
 
-A transform changes the graph layout in some way. 
+A transform can change the graph topology in some way. 
 There are several reasons it might be desirable to do this,
 for example: Pythia has recoil vertices which cause particle lines to have apparent "kinks", nonphysical vertices.
 These can be removed with -t`NoKinks`.
