@@ -1,8 +1,8 @@
-Here is a joboption fragment which will dump the first 10 events from `AOD.pool.root` and save them into `events.hepmc`.
+Here is a joboption fragment which will dump the first 10 events from `EVNT.pool.root` and save them into `events.hepmc`. You should run this on the EVNT dataset.
 
     from AthenaCommon.AppMgr import ServiceMgr
     import AthenaPoolCnvSvc.ReadAthenaPool
-    ServiceMgr.EventSelector.InputCollections = ["AOD.pool.root"]
+    ServiceMgr.EventSelector.InputCollections = ["EVNT.pool.root"]
 
     from AthenaCommon.AlgSequence import AlgSequence
     job = AlgSequence()
