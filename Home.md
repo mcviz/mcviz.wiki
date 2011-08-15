@@ -5,7 +5,9 @@
 * Python 2.6 or above
 * [graphviz](http://graphviz.org) (Present on [lxplus](http://plus.web.cern.ch/plus/))
 * mcviz's [source code](http://github.com/mcviz/repo/tarball/0.2).
-* some physics events to look at. Examples can be found in the [mcviz.examples repository](https://github.com/mcviz/mcviz.examples/tarball/master)
+* some physics events to look at. 
+ * Examples can be found in the [mcviz.examples repository](https://github.com/mcviz/mcviz.examples/tarball/master)
+ * [Instructions to get HepMC with Athena](https://github.com/mcviz/repo/wiki/HepMC-from-Athena)
 * A good svg viewer (Inkscape or Firefox will work nicely)
 
 ## Second, extract and bootstrap mcviz
