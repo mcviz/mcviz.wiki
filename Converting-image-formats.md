@@ -8,6 +8,8 @@ Or pdf files with missing lines and huge numbers. To fix the canvas size, you ca
 
 [[susy_fixed.png|frame]]
 
+Note the `-lFeynman:x=600:y=450` argument roughly sets the canvas size. The result may be smaller in one dimension due to different aspect ratios. It may also exceed these dimensions if elements get placed close to the edge.
+
 To convert the SVG into PNG as above we recommend [Inkscape](https://inkscape.org/en/). Inkscape can be invoked at the command line like so:
 
     inkscape --without-gui --file=susy.svg --export-png=susy_fixed.png --export-area-drawing
